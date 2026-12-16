@@ -1,0 +1,27 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller build artifacts (dist binary exceeds GitHub 100 MB limit; upload to GitHub Releases instead)
+build/
+dist/
+*.spec.bak
+
+# Local environments
+.venv/
+venv/
+.conda/
+
+# MDAnalysis / test / user generated outputs
+.*.xtc_offsets.npz
+.*.xtc_offsets.lock
+.*.trr_offsets.npz
+.*.trr_offsets.lock
+plot.png
+*.xvg
+*.params.json
+*.repro.py
