@@ -58,4 +58,18 @@ env -u PYTHONPATH LD_LIBRARY_PATH="$CONDA_PREFIX/lib" \
 ./dist/MD_GPU_Workbench
 ```
 
-> **Note for GitHub**: `build/` and `dist/` are excluded via `.gitignore` because the compiled binary (~166 MB) exceeds GitHub's 100 MB file-size limit; upload `dist/MD_GPU_Workbench` to **GitHub Releases** if distributing binaries.
+> **Note for GitHub**: `build/` and `dist/` are excluded via `.gitignore` because the compiled binary (`173,741,312` bytes / ~165.7 MiB) exceeds GitHub's 100 MB file-size limit; use the download links below.
+
+### Prebuilt Linux Executable Download
+
+* **GitHub Releases**: [Download `MD_GPU_Workbench` (`v1.0.0`, Linux x86_64)](https://github.com/achyuta-droid/md_gpu_gui/releases/tag/v1.0.0)
+* **Google Drive**: [Download `MD_GPU_Workbench` (Linux x86_64 folder)](https://drive.google.com/drive/folders/172MCfUUwXStn8WKnsRq23BAnMBt6Bdw3?usp=drive_link)
+* **SHA-256**: `783a7b31dc091350709d25ff48aefa4e3d28be3233febc83b1ad0664802188f9`
+
+After downloading `MD_GPU_Workbench`:
+
+```bash
+echo "783a7b31dc091350709d25ff48aefa4e3d28be3233febc83b1ad0664802188f9  MD_GPU_Workbench" | sha256sum -c -
+chmod +x MD_GPU_Workbench
+./MD_GPU_Workbench
+```
